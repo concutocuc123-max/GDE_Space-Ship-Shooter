@@ -9,14 +9,23 @@ namespace Lab02
     {
         [SerializeField] private float _pressedScale = 0.92f;
         [SerializeField] private float _animDuration = 0.1f;
+        [SerializeField] private bool _isPlayingClickSfx = true;
 
         private Button _button;
         private Vector3 _defaultScale;
+        private bool _isPressed;
 
         private void Awake()
         {
             _button = GetComponent<Button>();
             _defaultScale = transform.localScale;
+        }
+
+        private void OnDisable()
+        {
+            _isPressed = false;
+            transform.DOKill();
+            transform.localScale = _defaultScale;
         }
 
         private void OnDestroy()
@@ -28,30 +37,31 @@ namespace Lab02
         {
             if (!CanInteract()) return;
 
+            _isPressed = true;
             transform.DOKill();
             transform.DOScale(_defaultScale * _pressedScale, _animDuration)
                 .SetEase(Ease.OutQuad)
-                .SetUpdate(true);
+                .SetUpdate(true)
+                .SetLink(gameObject);
         }
 
         public void OnPointerUp(PointerEventData eventData)
         {
-            if (!CanInteract()) return;
+            if (!_isPressed) return;
+            _isPressed = false;
 
             transform.DOKill();
             transform.DOScale(_defaultScale, _animDuration)
                 .SetEase(Ease.OutBack)
-                .SetUpdate(true);
+                .SetUpdate(true)
+                .SetLink(gameObject);
         }
 
         public void OnPointerClick(PointerEventData eventData)
         {
-            if (!CanInteract()) return;
+            if (!_isPlayingClickSfx || !CanInteract()) return;
 
-            if (AudioManager.Instance != null)
-            {
-                AudioManager.Instance.PlayButtonClick();
-            }
+            AudioManager.Instance?.PlayButtonClick();
         }
 
         private bool CanInteract()

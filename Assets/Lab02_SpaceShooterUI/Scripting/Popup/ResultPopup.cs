@@ -1,3 +1,4 @@
+using System;
 using DG.Tweening;
 using TMPro;
 using UnityEngine;
@@ -13,6 +14,9 @@ namespace Lab02
         [SerializeField] private Button _replayBtn;
         [SerializeField] private Button _homeBtn;
 
+        private Action _onReplayOverride;
+        private Action _onHomeOverride;
+
         private void Awake()
         {
             if (_replayBtn != null) _replayBtn.onClick.AddListener(OnPressReplayBtn);
@@ -27,11 +31,21 @@ namespace Lab02
             if (_homeBtn != null) _homeBtn.onClick.RemoveListener(OnPressHomeBtn);
         }
 
+        public void SetCustomActions(Action onReplay, Action onHome = null)
+        {
+            _onReplayOverride = onReplay;
+            _onHomeOverride = onHome;
+        }
+
         public void ShowResult(int finalScore)
         {
             bool isNewRecord = SaveManager.TrySaveHighScore(finalScore);
             int highScore = SaveManager.GetHighScore();
+            ShowResult(finalScore, highScore, isNewRecord);
+        }
 
+        public void ShowResult(int finalScore, int highScore, bool isNewRecord)
+        {
             if (_scoreTxt != null)
             {
                 _scoreTxt.text = $"Score: {finalScore}";
@@ -52,7 +66,8 @@ namespace Lab02
                     _newRecordPanel.DOScale(Vector3.one * 1.12f, 0.45f)
                         .SetLoops(-1, LoopType.Yoyo)
                         .SetEase(Ease.InOutSine)
-                        .SetUpdate(true);
+                        .SetUpdate(true)
+                        .SetLink(gameObject);
                 }
             }
 
@@ -63,12 +78,28 @@ namespace Lab02
         private void OnPressReplayBtn()
         {
             AudioManager.Instance?.PlayButtonClick();
+            Time.timeScale = 1f;
+
+            if (_onReplayOverride != null)
+            {
+                _onReplayOverride.Invoke();
+                return;
+            }
+
             SceneFlowManager.LoadSceneDirect(SceneFlowManager.GAME_SCENE);
         }
 
         private void OnPressHomeBtn()
         {
             AudioManager.Instance?.PlayButtonClick();
+            Time.timeScale = 1f;
+
+            if (_onHomeOverride != null)
+            {
+                _onHomeOverride.Invoke();
+                return;
+            }
+
             SceneFlowManager.LoadSceneDirect(SceneFlowManager.START_SCENE);
         }
     }

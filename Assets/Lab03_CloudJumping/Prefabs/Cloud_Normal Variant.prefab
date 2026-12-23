@@ -1,0 +1,98 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &6817823234812234371
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 7640590308179260564, guid: 97f346fb585e04537be78a6300e0120b, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 6.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 7640590308179260564, guid: 97f346fb585e04537be78a6300e0120b, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 7640590308179260564, guid: 97f346fb585e04537be78a6300e0120b, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7640590308179260564, guid: 97f346fb585e04537be78a6300e0120b, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7640590308179260564, guid: 97f346fb585e04537be78a6300e0120b, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7640590308179260564, guid: 97f346fb585e04537be78a6300e0120b, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7640590308179260564, guid: 97f346fb585e04537be78a6300e0120b, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7640590308179260564, guid: 97f346fb585e04537be78a6300e0120b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7640590308179260564, guid: 97f346fb585e04537be78a6300e0120b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7640590308179260564, guid: 97f346fb585e04537be78a6300e0120b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9104392861249573171, guid: 97f346fb585e04537be78a6300e0120b, type: 3}
+      propertyPath: m_Name
+      value: Cloud_Normal Variant
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 9104392861249573171, guid: 97f346fb585e04537be78a6300e0120b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5520457208181854012}
+    - targetCorrespondingSourceObject: {fileID: 9104392861249573171, guid: 97f346fb585e04537be78a6300e0120b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 524102979774111760}
+  m_SourcePrefab: {fileID: 100100000, guid: 97f346fb585e04537be78a6300e0120b, type: 3}
+--- !u!1 &2361164996391558064 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 9104392861249573171, guid: 97f346fb585e04537be78a6300e0120b, type: 3}
+  m_PrefabInstance: {fileID: 6817823234812234371}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &5520457208181854012
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2361164996391558064}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f15cc2f1ff248e448aed1ae158b3e5ac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Lab03.CloudPlatform
+--- !u!114 &524102979774111760
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2361164996391558064}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8c0cc8fb9412fe94ba7ce8a29ce79758, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Lab03.FallingCloudEffect
+  _fallDelay: 1.2
+  _fallDamping: 2.5
+  _destroyAfterFall: 3
+  _shakeStrength: 0.08

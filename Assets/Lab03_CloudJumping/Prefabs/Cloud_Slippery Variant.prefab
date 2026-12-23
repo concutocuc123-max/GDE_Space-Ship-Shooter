@@ -1,0 +1,114 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &7607344907398928730
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 3132214067565301202, guid: d78c5cdf40981485799c115f781e1552, type: 3}
+      propertyPath: m_Name
+      value: Cloud_Slippery Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 6486358475714076598, guid: d78c5cdf40981485799c115f781e1552, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 19.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6486358475714076598, guid: d78c5cdf40981485799c115f781e1552, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 6486358475714076598, guid: d78c5cdf40981485799c115f781e1552, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6486358475714076598, guid: d78c5cdf40981485799c115f781e1552, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6486358475714076598, guid: d78c5cdf40981485799c115f781e1552, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6486358475714076598, guid: d78c5cdf40981485799c115f781e1552, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6486358475714076598, guid: d78c5cdf40981485799c115f781e1552, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6486358475714076598, guid: d78c5cdf40981485799c115f781e1552, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6486358475714076598, guid: d78c5cdf40981485799c115f781e1552, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6486358475714076598, guid: d78c5cdf40981485799c115f781e1552, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 3132214067565301202, guid: d78c5cdf40981485799c115f781e1552, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8591232364726765105}
+    - targetCorrespondingSourceObject: {fileID: 3132214067565301202, guid: d78c5cdf40981485799c115f781e1552, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7341962722372081999}
+    - targetCorrespondingSourceObject: {fileID: 3132214067565301202, guid: d78c5cdf40981485799c115f781e1552, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8303462346604335642}
+  m_SourcePrefab: {fileID: 100100000, guid: d78c5cdf40981485799c115f781e1552, type: 3}
+--- !u!1 &4820377698206864520 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3132214067565301202, guid: d78c5cdf40981485799c115f781e1552, type: 3}
+  m_PrefabInstance: {fileID: 7607344907398928730}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &8591232364726765105
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4820377698206864520}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f15cc2f1ff248e448aed1ae158b3e5ac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Lab03.CloudPlatform
+--- !u!114 &7341962722372081999
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4820377698206864520}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8c0cc8fb9412fe94ba7ce8a29ce79758, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Lab03.FallingCloudEffect
+  _fallDelay: 1.2
+  _fallDamping: 2.5
+  _destroyAfterFall: 3
+  _shakeStrength: 0.08
+--- !u!114 &8303462346604335642
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4820377698206864520}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47ea5a56e87af9347a5f1001396d0bfa, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Lab03.SlipperyCloudEffect
+  _slipperyMaterial: {fileID: 13400000, guid: 9f39d41c6503c4ad08ec0c30f62936f9, type: 2}

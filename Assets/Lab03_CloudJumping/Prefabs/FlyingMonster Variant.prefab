@@ -1,0 +1,139 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &7812713576224655111
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 18648128877643460, guid: b8651d8711a6f4deba2795a126161faf, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 46698934448556461, guid: b8651d8711a6f4deba2795a126161faf, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 1962985409153447308, guid: b8651d8711a6f4deba2795a126161faf, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4737408828147849836, guid: b8651d8711a6f4deba2795a126161faf, type: 3}
+      propertyPath: m_Name
+      value: FlyingMonster Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 4737408828147849836, guid: b8651d8711a6f4deba2795a126161faf, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4837419476524194822, guid: b8651d8711a6f4deba2795a126161faf, type: 3}
+      propertyPath: m_UseGravity
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4837419476524194822, guid: b8651d8711a6f4deba2795a126161faf, type: 3}
+      propertyPath: m_Constraints
+      value: 120
+      objectReference: {fileID: 0}
+    - target: {fileID: 4837419476524194822, guid: b8651d8711a6f4deba2795a126161faf, type: 3}
+      propertyPath: m_CollisionDetection
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5408479323899744487, guid: b8651d8711a6f4deba2795a126161faf, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5585174806796833453, guid: b8651d8711a6f4deba2795a126161faf, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5738961726354370902, guid: b8651d8711a6f4deba2795a126161faf, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 6937735654604036561, guid: b8651d8711a6f4deba2795a126161faf, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6937735654604036561, guid: b8651d8711a6f4deba2795a126161faf, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 14.08
+      objectReference: {fileID: 0}
+    - target: {fileID: 6937735654604036561, guid: b8651d8711a6f4deba2795a126161faf, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.27
+      objectReference: {fileID: 0}
+    - target: {fileID: 6937735654604036561, guid: b8651d8711a6f4deba2795a126161faf, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6937735654604036561, guid: b8651d8711a6f4deba2795a126161faf, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6937735654604036561, guid: b8651d8711a6f4deba2795a126161faf, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6937735654604036561, guid: b8651d8711a6f4deba2795a126161faf, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6937735654604036561, guid: b8651d8711a6f4deba2795a126161faf, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6937735654604036561, guid: b8651d8711a6f4deba2795a126161faf, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6937735654604036561, guid: b8651d8711a6f4deba2795a126161faf, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6937735654604036561, guid: b8651d8711a6f4deba2795a126161faf, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7928019773972226670, guid: b8651d8711a6f4deba2795a126161faf, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 7934542225842009863, guid: b8651d8711a6f4deba2795a126161faf, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4737408828147849836, guid: b8651d8711a6f4deba2795a126161faf, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2917600644017663420}
+  m_SourcePrefab: {fileID: 100100000, guid: b8651d8711a6f4deba2795a126161faf, type: 3}
+--- !u!1 &3301980340841831787 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4737408828147849836, guid: b8651d8711a6f4deba2795a126161faf, type: 3}
+  m_PrefabInstance: {fileID: 7812713576224655111}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2917600644017663420
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3301980340841831787}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d408694dcb1c7924cb9b7165a2a54b4c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Lab03.FlyingMonster
+  _flySpeed: 3.5
+  _patrolDistance: 5
+  _bobAmplitude: 0.25
+  _bobFrequency: 2.5
+  _maxHp: 1
+  _contactDamage: 1
+  _killBonusScore: 25
+  _defeatClip: {fileID: 8300000, guid: c5b0ac22b3b754bc48a13c4e6c09d92c, type: 3}

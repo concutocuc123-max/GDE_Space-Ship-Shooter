@@ -19,12 +19,18 @@ namespace Lab02
         public virtual void Show()
         {
             gameObject.SetActive(true);
+            transform.SetAsLastSibling();
+            EnsureReferences();
             KillTweens();
 
             if (_BackdropGroup != null)
             {
                 _BackdropGroup.alpha = 0f;
-                _BackdropGroup.DOFade(1f, _OpenDuration).SetUpdate(true);
+                _BackdropGroup.interactable = true;
+                _BackdropGroup.blocksRaycasts = true;
+                _BackdropGroup.DOFade(1f, _OpenDuration)
+                    .SetUpdate(true)
+                    .SetLink(gameObject);
             }
 
             if (_WindowPanel != null)
@@ -32,17 +38,29 @@ namespace Lab02
                 _WindowPanel.localScale = Vector3.one * 0.75f;
                 _WindowPanel.DOScale(Vector3.one, _OpenDuration)
                     .SetEase(Ease.OutBack)
-                    .SetUpdate(true);
+                    .SetUpdate(true)
+                    .SetLink(gameObject);
             }
         }
 
         public virtual void Hide(Action onHidden = null)
         {
+            EnsureReferences();
             KillTweens();
+
+            if (!gameObject.activeSelf)
+            {
+                onHidden?.Invoke();
+                return;
+            }
 
             if (_BackdropGroup != null)
             {
-                _BackdropGroup.DOFade(0f, _CloseDuration).SetUpdate(true);
+                _BackdropGroup.interactable = false;
+                _BackdropGroup.blocksRaycasts = false;
+                _BackdropGroup.DOFade(0f, _CloseDuration)
+                    .SetUpdate(true)
+                    .SetLink(gameObject);
             }
 
             if (_WindowPanel != null)
@@ -50,6 +68,7 @@ namespace Lab02
                 _WindowPanel.DOScale(Vector3.one * 0.8f, _CloseDuration)
                     .SetEase(Ease.InBack)
                     .SetUpdate(true)
+                    .SetLink(gameObject)
                     .OnComplete(() =>
                     {
                         gameObject.SetActive(false);
@@ -60,6 +79,14 @@ namespace Lab02
             {
                 gameObject.SetActive(false);
                 onHidden?.Invoke();
+            }
+        }
+
+        private void EnsureReferences()
+        {
+            if (_BackdropGroup == null)
+            {
+                _BackdropGroup = GetComponent<CanvasGroup>();
             }
         }
 

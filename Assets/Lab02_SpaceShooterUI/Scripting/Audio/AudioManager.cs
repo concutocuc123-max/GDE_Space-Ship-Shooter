@@ -6,6 +6,8 @@ namespace Lab02
 {
     public class AudioManager : MonoBehaviour
     {
+        private const string LAB03_GAME_SCENE = "Lab03_Game";
+
         public static AudioManager Instance { get; private set; }
 
         [Header("Audio Sources")]
@@ -80,7 +82,7 @@ namespace Lab02
 
         private void PlayBgmForScene(string sceneName)
         {
-            if (sceneName == SceneFlowManager.GAME_SCENE)
+            if (sceneName == SceneFlowManager.GAME_SCENE || sceneName == LAB03_GAME_SCENE)
             {
                 PlayGameplayBgm();
             }
