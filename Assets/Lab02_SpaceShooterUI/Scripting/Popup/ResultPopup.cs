@@ -77,8 +77,8 @@ namespace Lab02
 
         private void OnPressReplayBtn()
         {
-            AudioManager.Instance?.PlayButtonClick();
             Time.timeScale = 1f;
+            AudioManager.Instance?.PlayButtonClick();
 
             if (_onReplayOverride != null)
             {
@@ -88,7 +88,6 @@ namespace Lab02
 
             SceneFlowManager.LoadSceneDirect(SceneFlowManager.GAME_SCENE);
         }
-
         private void OnPressHomeBtn()
         {
             AudioManager.Instance?.PlayButtonClick();

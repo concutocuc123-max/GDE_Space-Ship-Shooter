@@ -17,5 +17,11 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Lab02_SpaceShooterUI/Scene/Lab02_Game.unity
     guid: d51bd7b6f3c857b4d8047569f06d7e8f
+  - enabled: 1
+    path: Assets/Lab04_ShootingVFX/Scenes/Lab04_Level1.unity
+    guid: 18d5ecd34f3384c56b4b42df636b1579
+  - enabled: 1
+    path: Assets/Lab04_ShootingVFX/Scenes/Lab04_Level2.unity
+    guid: 93f817931b5bd40dc8a1ba3d6a87a33a
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

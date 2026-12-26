@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bfea89226ac898242b687dcaec3cdbb9, type: 3}
+  m_Name: Weapon_Rifle
+  m_EditorClassIdentifier: Assembly-CSharp::Lab04.WeaponSO
+  WeaponName: Rifle
+  IsAutomatic: 1
+  FireRate: 10
+  BulletSpeed: 65
+  BulletLifetime: 3
+  Damage: 1
+  HitForce: 3
+  ExplosionRadius: 0
+  ExplosionForce: 0
+  BulletPrefab: {fileID: 7990680863290445956, guid: 04acc6bebd6d8ee488eea2e28ef40b48, type: 3}
+  HitEffectPrefab: {fileID: 5740761381568108436, guid: 9dd24fd1d81d4304596b29e99a1796bd, type: 3}
+  FireClip: {fileID: 8300000, guid: f5dc1a65acc9449e8b0d28d1866348f5, type: 3}
+  HitClip: {fileID: 8300000, guid: f3896cd09fe94454f8ebc64fcf01bbf2, type: 3}

@@ -1,0 +1,4 @@
+Kenney Digital Audio, Impact Sounds (kenney.nl): Creative Commons Zero, CC0
+  Shot_Pistol, Shot_Rifle, Shot_Launcher, Hit, Crate_Break, Portal_Open, Portal_Enter
+Made for this course, free to use:
+  Explosion, Rain, Wind

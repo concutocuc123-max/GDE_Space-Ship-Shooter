@@ -7,6 +7,8 @@ namespace Lab02
     public class AudioManager : MonoBehaviour
     {
         private const string LAB03_GAME_SCENE = "Lab03_Game";
+        private const string LAB04_LEVEL1_SCENE = "Lab04_Level1";
+        private const string LAB04_LEVEL2_SCENE = "Lab04_Level2";
 
         public static AudioManager Instance { get; private set; }
 
@@ -17,6 +19,8 @@ namespace Lab02
         [Header("BGM Clips")]
         [SerializeField] private AudioClip _bgmClip;
         [SerializeField] private AudioClip _gameplayBgmClip;
+        [SerializeField] private AudioClip _lab04Level1BgmClip;
+        [SerializeField] private AudioClip _lab04Level2BgmClip;
 
         [Header("Game Over Music")]
         [SerializeField] private AudioClip _gameOverClip;
@@ -82,7 +86,21 @@ namespace Lab02
 
         private void PlayBgmForScene(string sceneName)
         {
-            if (sceneName == SceneFlowManager.GAME_SCENE || sceneName == LAB03_GAME_SCENE)
+            if (sceneName == LAB04_LEVEL1_SCENE)
+            {
+                AudioClip clip = _lab04Level1BgmClip != null
+                    ? _lab04Level1BgmClip
+                    : (_gameplayBgmClip != null ? _gameplayBgmClip : _bgmClip);
+                PlayBgm(clip, loop: true, forceRestart: false);
+            }
+            else if (sceneName == LAB04_LEVEL2_SCENE)
+            {
+                AudioClip clip = _lab04Level2BgmClip != null
+                    ? _lab04Level2BgmClip
+                    : (_gameplayBgmClip != null ? _gameplayBgmClip : _bgmClip);
+                PlayBgm(clip, loop: true, forceRestart: false);
+            }
+            else if (sceneName == SceneFlowManager.GAME_SCENE || sceneName == LAB03_GAME_SCENE)
             {
                 PlayGameplayBgm();
             }
